@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+.venv/
+venv/
+env/
+ml_env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local datasets and generated model artifacts
+part1/dataset/
+*.h5
+*.keras
+*.npy
+labels.csv
+test.jpg
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Logs
+*.log
