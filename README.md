@@ -4,6 +4,8 @@ An experimental computer-vision project that uses OpenCV, TensorFlow/Keras and S
 
 > **Note:** Predictions are estimates from trained models and may be inaccurate. Gender and skin-tone labels are model outputs, not definitive statements about a person. Use this project only with informed consent and avoid consequential decisions based on its predictions.
 
+> **Repository status:** This personal repository currently contains project documentation and setup metadata only. The upstream Python implementation has not been copied here because the upstream repository has no license file establishing redistribution terms. Add the source only after receiving permission from the original author, or use GitHub's Fork feature to preserve upstream attribution and history. Dataset files and trained model artifacts are also not included.
+
 ## Features
 
 - Face detection with OpenCV's Haar cascade.
